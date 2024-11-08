@@ -1,2 +1,2 @@
-# Power-BI-My-Notes---All
+# Power-BI-My-Notes-All
 Theory
